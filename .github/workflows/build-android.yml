@@ -18,6 +18,7 @@ jobs:
         pip install buildozer cython kivy==2.1.0
     - name: Build APK
       run: |
+        buildozer init
         echo "y" | buildozer android debug
       continue-on-error: true
     - name: Upload APK
